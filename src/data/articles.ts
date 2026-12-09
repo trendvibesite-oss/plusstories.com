@@ -16,6 +16,28 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+  "id": "modo-us",
+  "slug": "modo-us",
+  "title": "Unlocking the Potential of Modo Us: A Comprehensive Guide",
+  "excerpt": "Explore the intricacies of this topic, a leading sweepstakes platform, and discover top alternatives that offer diverse gaming experiences.",
+  "content": "<p>Modo Us has become a pivotal name in the world of sweepstakes casinos, offering a unique blend of gaming and rewards through its Gold Coins (GC) and Sweepstakes Coins (SC) systems. Understanding how Modo Us operates can enhance your gaming experience.</p>\n<p>This guide will delve into the mechanics of Modo Us, compare it with leading alternatives, and provide insights into maximizing your benefits. Whether you're a seasoned player or new to sweepstakes gaming, there's valuable information ahead.</p>",
+  "author": "Marcus Vance",
+  "authorRole": "Senior Business & Digital Publishing Analyst",
+  "publishedAt": "2026-12-09",
+  "readTime": "8 min read",
+  "categorySlug": "tech",
+  "categoryName": "Technology",
+  "tags": [
+    "modo us",
+    "sweepstakes casinos",
+    "sweepstakes coins",
+    "gold coins",
+    "sweepstakes playthrough",
+    "no purchase necessary gaming"
+  ],
+  "featuredImage": "/images/auto-modo-us.svg"
+},
+  {
     id: "cnlawblog",
     slug: "cnlawblog",
     title: "CNLawBlog: Complete Guide to the Website, Legal Content, Topics & What to Know",
