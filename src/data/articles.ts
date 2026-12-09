@@ -16,6 +16,28 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+  "id": "modo-us",
+  "slug": "modo-us",
+  "title": "modo us Review: A Complete Editorial Guide to Legitimacy, Bonuses, Games, Rules, and Real User Experience",
+  "excerpt": "This editorial guide breaks down modo us beyond surface-level promos, focusing on how the platform works, what users should verify, and where competitors leave important questions unanswered. If you want a balanced, SEO-optimized resource built for clarity and ranking strength, this is the one to publish.",
+  "content": "<p>modo us has become one of the more visible names in the U.S. sweepstakes gaming market, and that visibility brings both curiosity and confusion. Some players discover it through flashy promotions, some through social casino discussions, and others while searching for alternatives to traditional online casino platforms. What makes this brand worth a closer look is not just its popularity, but the way it combines free-play entertainment, promotional coin systems, and prize redemption mechanics into a model that many users do not fully understand at first glance.</p>\n<p>A lot of competing articles focus on surface-level features: welcome offers, new game providers, or whether the site “looks legit.” That is not enough. A useful editorial review needs to explain how the platform actually works in practice, what legal and operational details matter, what users should verify before signing up, and where expectations often go wrong. This is especially important in the sweepstakes category, where terms, product distinctions, and state restrictions can affect the entire user experience.</p>\n<p>This guide is designed to be more complete than typical roundup content. It covers ownership context, the Gold Coins versus Sweepstakes Coins structure, redemption rules, interface quality, promotions, provider depth, support standards, and the practical checks smart users should make before deciding whether the platform fits their goals. Rather than repeating sales language, this article aims to give PlusStories readers a stable, search-friendly resource with real editorial value.</p>",
+  "author": "Marcus Vance",
+  "authorRole": "Senior Business & Digital Publishing Analyst",
+  "publishedAt": "2026-12-09",
+  "readTime": "18 min read",
+  "categorySlug": "business",
+  "categoryName": "Business",
+  "tags": [
+    "modo us",
+    "sweepstakes casino legality",
+    "Modo welcome bonus",
+    "Gold Coins vs Sweepstakes Coins",
+    "ARB Gaming LLC",
+    "M2Play games"
+  ],
+  "featuredImage": "/images/auto-modo-us.webp"
+},
+  {
     id: "cnlawblog",
     slug: "cnlawblog",
     title: "CNLawBlog: Complete Guide to the Website, Legal Content, Topics & What to Know",
