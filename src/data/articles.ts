@@ -16,6 +16,28 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+  "id": "ghost-of-yotei",
+  "slug": "ghost-of-yotei",
+  "title": "ghost of yotei: the complete editorial guide to story, setting, gameplay, folklore, editions, and PS5 performance",
+  "excerpt": "ghost of yotei is more than a new samurai action game headline. It blends revenge drama, northern Japan’s history, folklore, and PS5-era design choices into one of the most discussed PlayStation releases.",
+  "content": "<p>ghost of yotei has quickly become one of the most searched PlayStation topics because it combines three things audiences reliably care about: a prestige first-party action adventure, a fresh protagonist named Atsu, and an evocative historical setting tied to Mount Yōtei and northern Japan. What makes the conversation especially interesting is that it is not simply “more Ghost,” but a deliberate repositioning of the franchise’s identity. Instead of leaning only on familiarity, the game appears to use a new landscape, a different social context, and a revenge-driven premise to create something recognizably connected yet structurally distinct.</p>\n<p>That shift matters for both players and search intent. Some people want a clean answer on what ghost of yotei actually is. Others are trying to understand its setting in 1603 Ezo, its relationship to Ghost of Tsushima, the role of Japanese folklore, or whether the title’s meaning hints at a supernatural layer. There is also a practical audience: buyers comparing editions, PS5 features, language support, post-launch content, and whether this is a direct sequel or a standalone experience.</p>\n<p>This guide is built to answer all of those angles in one place. Rather than repeating announcement-level information, it breaks down the title through story design, regional history, cultural influences, gameplay expectations, technical performance, and community reception. The goal is simple: give readers a sharper, more useful picture of ghost of yotei than the typical overview article.</p>",
+  "author": "Marcus Vance",
+  "authorRole": "Senior Business & Digital Publishing Analyst",
+  "publishedAt": "2026-12-11",
+  "readTime": "21 min read",
+  "categorySlug": "tech",
+  "categoryName": "Technology",
+  "tags": [
+    "ghost of yotei",
+    "Atsu Ghost of Yōtei",
+    "Yōtei Six",
+    "Ainu culture Ghost of Yōtei",
+    "Onryō Japanese folklore",
+    "Ghost of Tsushima sequel comparison"
+  ],
+  "featuredImage": "/images/auto-ghost-of-yotei.webp"
+},
+  {
   "id": "realtor-com",
   "slug": "realtor-com",
   "title": "realtor com: The Complete Guide to Features, MLS Listing Accuracy, Rentals, Safety, and Smarter Home Search",
