@@ -16,6 +16,28 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+  "id": "jcpenney-kiosk",
+  "slug": "jcpenney-kiosk",
+  "title": "jcpenney kiosk: The Complete 2026 Guide to Login, Pay, Schedules, Benefits, and Associate Access",
+  "excerpt": "The jcpenney kiosk is more than a simple employee login page—it is the core self-service system associates use for schedules, pay, benefits, and tax records. This guide also explains the lesser-known in-store kiosk tools shaping customer service, so readers get the full picture competitors usually miss.",
+  "content": "<p>jcpenney kiosk searches usually come from people with an urgent task: checking tomorrow’s shift, downloading a pay stub, opening W-2 records, or figuring out whether a former employee account still works. That urgency is exactly why so many weak articles rank for this topic. They tend to repeat the same generic advice, blur together outdated login steps, and rarely explain the difference between the employee portal and the in-store systems associates use during customer service.</p>\n<p>This guide takes a more practical, verified, and editorial approach. Instead of treating the topic like a thin login note, it maps the full ecosystem around JCPenney associate access: what the portal actually is, who can use it, how current and former associates should approach sign-in, what common errors usually mean, and how internal kiosk tools connect to real store operations. That broader context matters because not every “kiosk” reference points to the same thing.</p>\n<p>Just as important, this article is built to answer the intent behind the keyword, not merely repeat it. You will find login logic, security checks, schedule and payroll explanations, comparison tables, edge cases for separated employees, and a clear breakdown of the retail technology side that many competitors ignore. If you need a dependable reference rather than a recycled summary, this is the version to keep.</p>",
+  "author": "Marcus Vance",
+  "authorRole": "Senior Business & Digital Publishing Analyst",
+  "publishedAt": "2026-12-16",
+  "readTime": "18 min read",
+  "categorySlug": "services",
+  "categoryName": "Services",
+  "tags": [
+    "jcpenney kiosk",
+    "associate kiosk login",
+    "jcpassociates.com kiosk",
+    "former associate kiosk access",
+    "JTime schedule kiosk",
+    "employee self-service portal"
+  ],
+  "featuredImage": "/images/auto-jcpenney-kiosk.webp"
+},
+  {
   "id": "eleads-login",
   "slug": "eleads-login",
   "title": "Eleads Login: The Complete Dealership CRM Access Guide for Sign-In, SSO, Security, and Troubleshooting",
