@@ -16,6 +16,28 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+  "id": "weird-wealth",
+  "slug": "weird-wealth",
+  "title": "Weird Wealth: The Real Meaning, Legit Income Ideas, and Smarter Ways to Build It",
+  "excerpt": "Weird wealth is more than a trendy phrase—it describes unconventional ways people build income, autonomy, and durable financial flexibility. This guide explains what it really means, how to evaluate legitimacy, and which strategies have real earning potential.",
+  "content": "<p>Weird wealth has become one of those search terms people encounter from two directions at once: curiosity about unusual income, and confusion about the websites or brands that use the phrase. That overlap is exactly why the topic deserves a more serious guide. At its core, the idea is simple. Money, leverage, and financial resilience do not always come from a salary, a rental property, or a retirement account. Sometimes they come from odd skills, underused assets, tiny digital products, niche expertise, or forms of freedom that do not show up neatly on a bank statement.</p>\n<p>The problem is that online coverage often swings to extremes. One side turns unconventional income into fantasy, promising easy money from obscure tricks. The other reduces the idea to a vague lifestyle slogan about freedom and autonomy. Neither is especially useful if you want to know what is real, what is exaggerated, and what can actually fit a working adult’s schedule or risk tolerance. Search results also muddy the waters by blending the phrase with websites that may have different owners, purposes, or quality levels.</p>\n<p>This article takes a clearer editorial approach. Instead of selling a dream, it breaks down definitions, legitimacy checks, realistic earning ranges, implementation steps, audience-specific ideas, and the overlooked forms of non-financial wealth that often matter just as much. If your goal is to understand weird wealth in a way that is practical, searchable, and stable over time, this is the version worth keeping.</p>",
+  "author": "Marcus Vance",
+  "authorRole": "Senior Business & Digital Publishing Analyst",
+  "publishedAt": "2026-12-17",
+  "readTime": "17 min read",
+  "categorySlug": "business",
+  "categoryName": "Business",
+  "tags": [
+    "weird wealth",
+    "alternative income streams",
+    "unconventional side hustles",
+    "passive digital income",
+    "intangible wealth",
+    "autonomy through income"
+  ],
+  "featuredImage": "/images/auto-weird-wealth.webp"
+},
+  {
   "id": "jcpenney-kiosk",
   "slug": "jcpenney-kiosk",
   "title": "jcpenney kiosk: The Complete 2026 Guide to Login, Pay, Schedules, Benefits, and Associate Access",
