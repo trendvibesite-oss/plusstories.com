@@ -16,6 +16,28 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+  "id": "navy-federal-login",
+  "slug": "navy-federal-login",
+  "title": "Navy Federal Login: The Complete Guide to Secure Sign-In, Recovery, and Troubleshooting",
+  "excerpt": "This editorial guide breaks down the Navy Federal login process with practical, current advice for web, mobile, recovery, and troubleshooting. It also explains key account terms, common errors, and security habits that can prevent lockouts and fraud.",
+  "content": "<p>Navy Federal login is more than a simple username-and-password screen. For many members, it is the gateway to checking balances, reviewing transactions, sending transfers, paying bills, managing cards, and handling urgent account tasks without visiting a branch. Because so much financial activity begins at sign-in, getting the process right matters for both convenience and security.</p>\n<p>The search results around this topic are surprisingly uneven. Some pages only explain where to click. Others recycle generic troubleshooting steps without clarifying the difference between a forgotten password, a username issue, a service outage, or a device-specific problem. That leaves members frustrated, especially when they are locked out, seeing an unfamiliar error, or switching from an Access Number-based habit to a modern username workflow.</p>\n<p>This guide is designed to be more useful than a basic walkthrough. It covers the standard sign-in path on desktop and mobile, enrollment basics, recovery options, common NFCU login issues, security best practices, and what to do when the problem is not your account at all. If you want an up-to-date, practical reference you can actually use, this is the version to keep.</p>",
+  "author": "Marcus Vance",
+  "authorRole": "Senior Business & Digital Publishing Analyst",
+  "publishedAt": "2026-12-20",
+  "readTime": "19 min read",
+  "categorySlug": "services",
+  "categoryName": "Services",
+  "tags": [
+    "navy federal login",
+    "navy federal digital banking login",
+    "Navy Federal mobile app login",
+    "navy federal username reset",
+    "navy federal forgot password",
+    "Navy Federal Access Number"
+  ],
+  "featuredImage": "/images/auto-navy-federal-login.webp"
+},
+  {
   "id": "ticketmaster-login",
   "slug": "ticketmaster-login",
   "title": "Ticketmaster Login: The Complete Guide to Sign In, Fix Errors, and Recover Your Account",
