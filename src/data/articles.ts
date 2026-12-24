@@ -16,6 +16,28 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+  "id": "dark-shadow-on-computer-screen",
+  "slug": "dark-shadow-on-computer-screen",
+  "title": "Dark Shadow on Computer Screen: Complete Troubleshooting Guide for Monitors and Laptops",
+  "excerpt": "A dark patch, trail, or uneven area on a display can come from very different problems, from cable faults to panel damage. This guide breaks down the symptoms clearly so you can diagnose the issue fast, avoid wasted money, and choose the right fix.",
+  "content": "<p>A dark shadow on computer screen can mean several different things, and that is exactly why so many people misdiagnose it. One user sees a faint dark trail behind text while scrolling. Another notices a fixed gray patch in the corner that never moves. Someone else spots a duplicate image after a long work session and assumes the screen is dying. These symptoms may look similar at first glance, but they usually come from very different causes.</p>\n<p>The biggest mistake people make is jumping straight to replacement. In many cases, the problem is outside the panel itself: a loose cable, a poor-quality adapter, a docking station, a bad refresh setting, or an aggressive overdrive mode can all create artifacts that resemble damage. On the other hand, some shadows are unmistakable signs of aging hardware, pressure marks, or burn-in. The goal is not just to list causes, but to help you separate harmless, fixable issues from expensive failures.</p>\n<p>This guide goes deeper than most basic how-tos. It covers motion trails, image retention, OLED burn-in, backlight defects, environmental heat, electromagnetic interference, gaming-specific artifacts, and the practical question most articles skip: when repair makes financial sense and when it does not. If you want an SEO-ready, reader-friendly, real-world guide for diagnosing display shadows correctly, start here.</p>",
+  "author": "Marcus Vance",
+  "authorRole": "Senior Business & Digital Publishing Analyst",
+  "publishedAt": "2026-12-24",
+  "readTime": "18 min read",
+  "categorySlug": "tech",
+  "categoryName": "Technology",
+  "tags": [
+    "dark shadow on computer screen",
+    "monitor ghosting",
+    "image retention",
+    "OLED burn-in",
+    "backlight aging",
+    "cable interference"
+  ],
+  "featuredImage": "/images/auto-dark-shadow-on-computer-screen.webp"
+},
+  {
   "id": "shadow-on-laptop-screen",
   "slug": "shadow-on-laptop-screen",
   "title": "Shadow on Laptop Screen: Complete Guide to Causes, Fixes, and Smart Diagnosis",
