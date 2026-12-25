@@ -16,6 +16,28 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+  "id": "jared-isaacman-harbortouch",
+  "slug": "jared-isaacman-harbortouch",
+  "title": "Jared Isaacman Harbortouch: How a Basement Payments Startup Grew Into a Major Fintech Story",
+  "excerpt": "Jared Isaacman’s Harbortouch chapter is more than a startup success story; it is a case study in bootstrapping, payments innovation, and aggressive scaling. This guide breaks down the company’s evolution, market context, business model, turning points, and what founders can realistically learn from it.",
+  "content": "<p>jared isaacman harbortouch is a search phrase people use when they want the real business backstory behind one of the more unusual entrepreneurial arcs in modern fintech. Before space missions, aviation headlines, and public-market attention, Isaacman was known for building a payments company from a modest starting point into a serious force in merchant services. That earlier chapter matters because it shows how a founder can identify a fragmented market, build a sales engine, and scale through persistence rather than glamour.</p>\n<p>Too many articles reduce the story to a neat myth: teenager starts in a basement, becomes billionaire, moves on to bigger ambitions. The more useful version is far more specific. It involves the merchant acquiring business, point-of-sale technology, the economics of payment processing, sales distribution, investor partnerships, and the shift from a transactional service model to a broader software-and-payments platform. Those details explain why the company mattered, and why it was able to evolve rather than fade.</p>\n<p>This guide takes an editorial, evidence-based look at the Harbortouch era, the business environment around it, and the strategic decisions that made the brand relevant. It also addresses what competitors often skip: the timeline, the product logic, the market pressures, the scaling playbook, and the lessons that still apply for founders in technology, services, and financial infrastructure.</p>",
+  "author": "Marcus Vance",
+  "authorRole": "Senior Business & Digital Publishing Analyst",
+  "publishedAt": "2026-12-25",
+  "readTime": "18 min read",
+  "categorySlug": "business",
+  "categoryName": "Business",
+  "tags": [
+    "jared isaacman harbortouch",
+    "United Bank Card",
+    "Shift4 Payments",
+    "basement startup",
+    "POS-as-a-Service",
+    "Searchlight Capital Partners"
+  ],
+  "featuredImage": "/images/auto-jared-isaacman-harbortouch.webp"
+},
+  {
   "id": "dark-shadow-on-computer-screen",
   "slug": "dark-shadow-on-computer-screen",
   "title": "Dark Shadow on Computer Screen: Complete Troubleshooting Guide for Monitors and Laptops",
