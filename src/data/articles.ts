@@ -16,6 +16,28 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+  "id": "georgia-business-entity-search",
+  "slug": "georgia-business-entity-search",
+  "title": "Georgia Business Entity Search: The Complete Editorial Guide for Smarter Company Verification",
+  "excerpt": "This editorial guide explains how to research Georgia companies with more precision than a basic lookup tutorial. It covers search methods, status meanings, name checks, filing records, due diligence, and practical next steps for founders, buyers, and researchers.",
+  "content": "<p>Georgia business entity search is one of the most useful public-record tools for anyone trying to confirm whether a company actually exists, whether it is in good standing, and whether its public filing history matches what the business claims. For entrepreneurs, it helps avoid naming conflicts before formation. For customers, contractors, lenders, and researchers, it offers a practical first layer of verification that can reveal whether a company is active, administratively dissolved, or registered under a different legal name than the one it markets publicly.</p>\n<p>What makes Georgia’s system especially important is that many people use it for the wrong purpose. They assume a quick database result answers every legal question. It does not. A public entity record can tell you a lot about formation, status, principal office details, annual registrations, and registered agent information, but it does not replace trademark clearance, licensing checks, county DBA verification, or tax compliance confirmation. That gap is where many short competitor guides fall short.</p>\n<p>This article is built to be more practical. Instead of just listing search steps, it explains how to interpret what you find, how to avoid false confidence, and what to do next if the results show a conflict, lapse, or missing detail. Whether you are launching an LLC, vetting a vendor, checking a nonprofit, or confirming a corporation’s record for due diligence, the goal here is clarity you can actually use.</p>",
+  "author": "Marcus Vance",
+  "authorRole": "Senior Business & Digital Publishing Analyst",
+  "publishedAt": "2026-12-28",
+  "readTime": "19 min read",
+  "categorySlug": "business",
+  "categoryName": "Business",
+  "tags": [
+    "georgia business entity search",
+    "eCorp Georgia business search",
+    "Georgia SOS business entity lookup",
+    "Georgia LLC lookup",
+    "Georgia registered agent lookup",
+    "Georgia business control number search"
+  ],
+  "featuredImage": "/images/auto-georgia-business-entity-search.webp"
+},
+  {
   "id": "wolfram-alpha-vs-siri",
   "slug": "wolfram-alpha-vs-siri",
   "title": "Wolfram Alpha vs Siri: Which One Is Better for Answers, Productivity, and Everyday Use?",
