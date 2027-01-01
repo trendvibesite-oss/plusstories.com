@@ -16,6 +16,28 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+  "id": "game-of-thrones-sports",
+  "slug": "game-of-thrones-sports",
+  "title": "Game of Thrones Sports: The Complete Guide to Westeros Teams, Fantasy Leagues, Branding, and Real-World Sports Crossovers",
+  "excerpt": "This editorial guide examines how game of thrones sports works as a fan culture, branding, and strategy concept across real sports, fantasy leagues, and digital competition. It goes beyond competitor coverage with practical frameworks, analytics ideas, and content angles built for long-term search relevance.",
+  "content": "<p>game of thrones sports is one of those search topics that looks niche at first glance, but it opens into something much larger: how a major fantasy property behaves like a sports ecosystem. The rival houses resemble franchises, the sigils function like logos, alliances work like trades, and major battles play out with the drama of a title game. That is why the keyword keeps resurfacing across fan media, sports commentary, merchandise design, and speculative league-building.</p>\n<p>The existing search results usually take one of four paths. Some focus on themed sports nights and celebrity crossovers. Others imagine Westeros as a literal professional league. A few turn the houses into logo systems or apparel concepts. What most miss is the full framework that makes game of thrones sports such a durable idea: competition structure, fan identity, performance metrics, coaching analogies, digital gaming applications, and commercial value.</p>\n<p>This guide is built to close those gaps. Instead of repeating surface-level references, it explains why game of thrones sports works, how to structure it into better content or campaigns, which entities matter for semantic SEO, and what practical formats can keep readers engaged longer. If your goal is to publish the most complete article on the subject, this is the benchmark to beat.</p>",
+  "author": "Marcus Vance",
+  "authorRole": "Senior Business & Digital Publishing Analyst",
+  "publishedAt": "2027-01-01",
+  "readTime": "17 min read",
+  "categorySlug": "business",
+  "categoryName": "Business",
+  "tags": [
+    "game of thrones sports",
+    "Westeros fantasy league",
+    "GoT house fantasy draft",
+    "fantasy character statistics",
+    "sports branding",
+    "esports analogy"
+  ],
+  "featuredImage": "/images/auto-game-of-thrones-sports.webp"
+},
+  {
   "id": "neurogum-net-worth",
   "slug": "neurogum-net-worth",
   "title": "neurogum net worth: a realistic look at valuation, founders, sales, and growth",
